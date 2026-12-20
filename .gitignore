@@ -1,0 +1,15 @@
+
+node_modules/
+
+.env
+.env.*
+
+dist/
+dist-ssr/
+
+*.zip
+
+
+*.log
+
+__pycache__/
